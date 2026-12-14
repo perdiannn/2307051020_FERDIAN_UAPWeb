@@ -704,11 +704,46 @@ select:focus {
     font-size: 0.82rem;
 }
 
+
+/* Memastikan tabel memenuhi lebar container */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: auto;
+}
+
+/* Menyamakan perataan seluruh isi tabel */
+.data-table th,
+.data-table td {
+    vertical-align: middle;
+}
+
+/* Mengatur kolom Aksi agar tidak menyempit */
+.data-table th:last-child,
+.data-table td.action-cell {
+    min-width: 130px;
+    white-space: nowrap;
+    text-align: center;
+}
+
+/* Membuat tombol Edit dan Hapus sejajar */
 .action-cell {
+    display: table-cell;
+}
+
+.action-cell .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: 2px;
+    vertical-align: middle;
+}
+
+/* .action-cell {
     display: flex;
     gap: 6px;
     justify-content: center;
-}
+} */
 
 /* 11. HALAMAN AUTHENTICATION & ALERT */
 .auth-container {
