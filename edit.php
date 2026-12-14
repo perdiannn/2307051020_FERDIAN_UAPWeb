@@ -133,6 +133,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 <li><a href="dashboard.php">Dashboard</a></li>
                 <li><a href="index.php" class="nav-active">Data Peserta</a></li>
                 <li><a href="tambah.php">Tambah Peserta</a></li>
+                <li><a href="https://www.instagram.com/himakomunila/" target="_blank" rel="noopener noreferrer">Profile Himakom</a></li>
                 <li><a href="logout.php" class="btn-logout">Logout</a></li>
             </ul>
         </nav>
